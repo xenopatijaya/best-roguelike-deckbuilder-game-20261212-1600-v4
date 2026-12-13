@@ -1,0 +1,1 @@
+{"description":"Kindlefall — Burn Your Deck to Grow Stronger. A roguelike deckbuilder: burn your own cards forever to inscribe permanent Embers, and plan around forecast enemy intents.","name":"kindlefall","private":true,"scripts":{"serve":"node serve.ts","test":"node tests/engine.test.mjs && node tests/balance.mjs"},"type":"module","version":"4.0.0"}
