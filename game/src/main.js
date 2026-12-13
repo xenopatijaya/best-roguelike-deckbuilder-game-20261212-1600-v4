@@ -710,7 +710,7 @@ function endHTML() {
 
 // ---------- modals ----------
 function modalHTML() {
-  if (run && run.pendingEmber) {
+  if (run && run.pendingEmber && screen !== "end") {
     const p = run.pendingEmber;
     return `<div class="modal-bg"><div class="modal">
       <div style="font-size:70px">🔥</div>
